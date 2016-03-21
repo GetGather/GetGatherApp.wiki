@@ -1,0 +1,37 @@
+h1. Plano de Iterações
+
+h2. Histórico de Revisões
+
+|_.Versão|_.Data|_.Descrição|_.Autor|
+|1.0|21/03/2016|Criação do documento|Nicolas Boarin|
+
+h2. 1. Introdução
+
+h3. 1.1 Finalidade
+
+O 'Plano de Iterações' tem como finalidade descrever as atividades feitas e previstas em uma ordem cronológica a fim de mostrar como está sendo e será o desenvolvimento do projeto.
+
+h3. 1.2 Escopo
+
+GatGather é um projeto realizado na disciplina de Desenho de Software sendo ministrada pela professora Milene Serrano (UNB - Gama 'FGA'). Este é o plano de iteração que constará as atividades feitas ou previstas durante a matéria, iniciada no 1º semestre de 2016.
+
+h2. 2. Plano
+    
+Descrição do Plano.
+
+|_\2. Iteração 1 - 14/03/2015 a 28/03/2015 |
+|_\2. Semana 1|
+|_. Fase: |Concepção|
+|_/3. Atividades: |Definir tema|
+|Estudar tecnologias relacionadas ao tema|
+|Organizar repositório no GitHub|
+|_\2. Semana 2|
+|_. Fase: |Concepção|
+|_/6. Atividades: |Criar 'Documento de Visão'|
+|Elaborar 'Glossário'|
+|Conceber 'Diagrama de Casos de Uso'|
+|Especificar Casos de Uso|
+|Produzir 'Especificação Suplementar'|
+|Criar 'Documento de Regras de Negócio'|
+
+***
