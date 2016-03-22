@@ -10,3 +10,4 @@ Ele está sendo desenvolvido durante a disciplina de Desenho de Software 2016-1 
 h1. Quem desenvolve
 
 !https://github.com/GetGather/GetGatherApp/blob/master/ImagesWiki/devicon/devicon_atilla.png! !https://github.com/GetGather/GetGatherApp/blob/master/ImagesWiki/devicon/devicon_levi.png! !https://github.com/GetGather/GetGatherApp/blob/master/ImagesWiki/devicon/devicon_mello.png! !https://github.com/GetGather/GetGatherApp/blob/master/ImagesWiki/devicon/devicon_nicolas.png!
+
