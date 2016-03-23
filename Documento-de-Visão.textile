@@ -4,10 +4,11 @@ h2. Histórico de Revisões
 
 |_.Versão|_.Data|_.Descrição|_.Autor|
 |1.0|21/03/2016|Criação do documento|Nicolas Boarin|
+|1.1|23/03/2016|Introdução|Levi Moraes|
 
 h2. 1. Introdução
-
-Introdução
+A internet é um marco na historia da sociedade moderna. Com o passar do tempo a internet evoluiu, ela saiu de um grupo de universidades onde poucas pessoas tinham acesso, para o que pode ser considerado a forma mais democrática das pessoas exporem suas opiniões, compartilharem conhecimento ou simplesmente se divertir   
+Desde de 2010 o mercado mobile tem se mostrado um grande atrativo para desenvolvedores de todas as categorias, do autodidata que começou a aprender a programar em casa, até o programador mais antigo. Mas não somente programadores mas pessoas de outras áreas fora do ramo da tecnologia, essas pessoas são: médicos, fisioterapeutas, físicos, professores entre diversos outros que encontraram no mercado mobile uma forma de solucionar um problema que era comum a varias pessoas.
 
 h2. 2. Posicionamento
 
