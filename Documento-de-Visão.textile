@@ -22,13 +22,12 @@ h3. 2.1. Descrição do Problema
 
 h2. 3. Descrição dos Envolvidos e dos Usuários
 
-Usuários ativos em comunidades de troca de conhecimento, ou simplesmente pessoas que estejam abertas
-a aumentar o seu circulo de amizade
+Usuários ativos em comunidades de troca de conhecimento, ou simplesmente pessoas que estejam abertas a aumentar o seu circulo de amizade
 
 h3. 3.1. Resumo dos Envolvidos
 
 |_.Nome|_.Descrição|_.Responsabilidades|
-|/3. Envolvido|/3. Descrição|Responsabilidade 1|
+|/3. Desenvolvedores|/3. Equipe responsável por desenvolver a solução tecnológica|Desenvolver solução tecnológica |
 |Responsabilidade 2|
 |Responsabilidade 3|
 
@@ -42,7 +41,8 @@ h3. 3.2. Resumo dos Usuários
 
 h3. 3.3. Ambiente do Usuário
 
-* Ambiente;
+A solução a ser desenvolvida envolve um ambiente web e um mobile. O ambiente mobile é uma transposição do modelo web para o ambiente mobile com suas devidas alterações sempre garantindo a usabilidade como primazia. Tanto o ambiente mobile quanto o web requerem uma conexão estável com a internet para atualizações nos perfis sugestões de novos grupo. 
+Por se tratar de um grupo de usuários que são mais suscetíveis a novas tecnologias, o uso da solução se concentra nos momentos em que o usuário encontra-se ocioso e deseja interagir com um novo circulo de amizade
 
 h3. 3.4. Principais Necessidades dos Usuários ou Envolvidos
 
