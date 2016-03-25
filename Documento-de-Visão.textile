@@ -5,7 +5,7 @@ h2. Histórico de Revisões
 |_.Versão|_.Data|_.Descrição|_.Autor|
 |1.0|21/03/2016|Criação do documento|Nicolas Boarin|
 |1.1|23/03/2016|Introdução|Levi Moraes|
-
+|1.2|24/03/2016|Posicionamento e Descrição|Levi Moraes|
 h2. 1. Introdução
 
 A internet é um marco na historia da sociedade moderna. Com o passar do tempo a internet evoluiu, ela saiu de um grupo de universidades onde poucas pessoas tinham acesso, para o que pode ser considerado a forma mais democrática das pessoas exporem suas opiniões, compartilharem conhecimento ou simplesmente se divertir   
@@ -15,12 +15,15 @@ h2. 2. Posicionamento
 
 h3. 2.1. Descrição do Problema
 
-|_.O problema de| - |
-|_.afeta| - |
-|_.cujo impacto é| - |
-|_.uma boa solução seria| - |
+|_.O problema de| Encontrar grupos  |
+|_.afeta| Jovens e Adultos que desejam encontrar grupos com interesses em comum |
+|_.cujo impacto é|Pessoas que tem interesses em comum que deixam de se conhecer  |
+|_.uma boa solução seria| Um organizador de grupos em comum |
 
 h2. 3. Descrição dos Envolvidos e dos Usuários
+
+Usuários ativos em comunidades de troca de conhecimento, ou simplesmente pessoas que estejam abertas
+a aumentar o seu circulo de amizade
 
 h3. 3.1. Resumo dos Envolvidos
 
