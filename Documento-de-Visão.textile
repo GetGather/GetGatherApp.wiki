@@ -28,16 +28,12 @@ h3. 3.1. Resumo dos Envolvidos
 
 |_.Nome|_.Descrição|_.Responsabilidades|
 |/3. Desenvolvedores|/3. Equipe responsável por desenvolver a solução tecnológica|Desenvolver solução tecnológica |
-|Responsabilidade 2|
-|Responsabilidade 3|
+|/3. Pessoa|/3. Pessoa que querem conhecer novas pessoas|Participar ativamente com criticas e sugestões de melhoria para a aplicação|
 
 h3. 3.2. Resumo dos Usuários
 
 |_.Nome|_.Descrição|_.Responsabilidades|
-|/4.Usuario|Descrição 1|Responsabilidade 1|
-|Descrição 2|Responsabilidade 2|
-|Descrição 3|/2.Responsabilidade 3|
-|Descrição 4|
+|/4.Pessoa|Qualquer pessoa que possua interesse em redes sociais|possuir um Smartphone que esteja de acordo com os requisitos estabelecidos |
 
 h3. 3.3. Ambiente do Usuário
 
@@ -47,8 +43,8 @@ Por se tratar de um grupo de usuários que são mais suscetíveis a novas tecnol
 h3. 3.4. Principais Necessidades dos Usuários ou Envolvidos
 
 |_.Necessidade|_.Prioridade|_.Preocupações|_.Solução Atual|_.Solução Proposta|
-|/2.Necessidade1|/2.1|/2.Preocupações|Solução1|/2.Proposta|
-|Solução2|
+|/2.Acesso a internet|/2.1|/2.Locais de difícil recepção de sinal|Utilização na residência|/2.Proposta|
+|Procurar um local com melhor recepção|
 
 
 h2. 4. Visão Geral do Produto
