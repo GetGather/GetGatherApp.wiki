@@ -63,7 +63,10 @@ Suposições e dependências do produto
 
 h2. 5. Recursos do Produto
 
-* Recurso 1 
+* Gerenciador de grupos
+* Inscrição em novos grupos
+* Sugestão de novos grupos
+* Acompanhamento dos grupos inscritos
 
 h2. 6. Outros Requisitos do Produto
 
