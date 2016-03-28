@@ -46,8 +46,7 @@ Por se tratar de um grupo de usuários que são mais suscetíveis a novas tecnol
 h3. 3.4. Principais Necessidades dos Usuários ou Envolvidos
 
 |_.Necessidade|_.Prioridade|_.Preocupações|_.Solução Atual|_.Solução Proposta|
-|/2.Acesso a internet|/2.1|/2.Locais de difícil recepção de sinal|Utilização na residência|/2.Proposta|
-|Procurar um local com melhor recepção|
+|/2. Encontrar pessoas com interesses em comum|/2.1|/2. A dificuldade de encontrar pessoas com interesses parecidos| Procurar manualmente por pessoas com gostos parecidos | Aplicativo para automatizar a procura |
 
 
 h2. 4. Visão Geral do Produto
