@@ -1,7 +1,7 @@
 *Fase de Concepção*
 # "Documento de Visão":https://github.com/GetGather/GetGatherApp/wiki/Documento-de-Visão
 # "Plano de Iteração":https://github.com/GetGather/GetGatherApp/wiki/Plano-de-Iterações
-# "Modelo e Especificação de Caso de Uso":https://github.com/GetGather/GetGatherApp/wiki/Home
+# "Modelo e Especificação de Caso de Uso":https://github.com/GetGather/GetGatherApp/wiki/Modelo-e-Especifica%C3%A7%C3%A3o-de-Caso-de-Uso
 ## "Especificação UC01":https://github.com/GetGather/GetGatherApp/wiki/Home
 # "Glossário":https://github.com/GetGather/GetGatherApp/wiki/Gloss%C3%A1rio
 # "Especificação Suplementar":https://github.com/GetGather/GetGatherApp/wiki/Home
