@@ -30,7 +30,7 @@ Descrição do Plano.
 |Organizar repositório no GitHub|Levi|
 |_\3. Semana 2|
 |_. Fase: |_\2. Concepção|
-|_/6. Atividades: |Criar 'Documento de Visão'|Nicolas|
+|_/5. Atividades: |Criar 'Documento de Visão'|Nicolas|
 |Elaborar 'Glossário'|Átilla|
 |Conceber 'Diagrama de Casos de Uso'|Levi|
 |Produzir 'Especificação Suplementar'|Nicolas|
