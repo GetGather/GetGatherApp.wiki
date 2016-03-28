@@ -6,6 +6,7 @@ h2. Histórico de Revisões
 |1.0|21/03/2016|Criação do documento|Nicolas Boarin|
 |1.1|23/03/2016|Introdução|Levi Moraes|
 |1.2|24/03/2016|Posicionamento e Descrição|Levi Moraes|
+|1.3|28/03/2016|Atualização dos envolvidos|Nicolas Boarin|
 
 h2. 1. Introdução
 
@@ -28,9 +29,9 @@ Usuários ativos em comunidades de troca de conhecimento, ou simplesmente pessoa
 h3. 3.1. Resumo dos Envolvidos
 
 |_.Nome|_.Descrição|_.Responsabilidades|
-|/3. Desenvolvedores|/3. Equipe responsável por desenvolver a solução tecnológica|Desenvolver solução tecnológica |
-|/3. Pessoa|/3. Pessoa que querem conhecer novas pessoas|Participar ativamente com criticas e sugestões de melhoria para a aplicação|
-
+|Desenvolvedores|Equipe responsável por desenvolver a solução tecnológica|Desenvolver solução tecnológica |
+|/2. Orientador|/2. Pessoa responsável por auxiliar o projeto do grupo|Participar ativamente com criticas e sugestões de melhoria para a aplicação|
+| Avalia o desempenho do time de desenvolvimento |
 h3. 3.2. Resumo dos Usuários
 
 |_.Nome|_.Descrição|_.Responsabilidades|
