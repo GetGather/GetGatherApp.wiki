@@ -25,6 +25,7 @@ h2. F
 h2. G
 
 **GATHERER** = usuário dono de um CLUB
+
 h2. H
 
 h2. I
