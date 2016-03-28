@@ -50,6 +50,8 @@ h3. 3.4. Principais Necessidades dos Usuários ou Envolvidos
 
 h2. 4. Visão Geral do Produto
 
+O aplicativo GetGather funciona como um facilitador que permite o usuário a encontrar eventos que, a partir de suas preferencias, determina opções de atividades e comunidades de interação para classificar o meio social ao qual o usuário de identifique, levando em consideração a localização que o mesmo se encontra.
+
 h3. 4.1. Perspectiva do Produto
 
 Descrição do produto
