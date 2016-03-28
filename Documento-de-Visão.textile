@@ -7,6 +7,7 @@ h2. Histórico de Revisões
 |1.1|23/03/2016|Introdução|Levi Moraes|
 |1.2|24/03/2016|Posicionamento e Descrição|Levi Moraes|
 |1.3|28/03/2016|Atualização dos envolvidos|Nicolas Boarin|
+|1.4|28/03/2016|Visão geral do produto|Átilla Gallio|
 
 h2. 1. Introdução
 
