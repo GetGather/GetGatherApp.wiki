@@ -1,4 +1,9 @@
+h1. Glossário
 
+h2. Histórico de Revisões
+
+|_.Versão|_.Data|_.Descrição|_.Autor|
+|1.0|28/03/2016|Criação do documento|Nicolas Boarin|
 
 ___A___
 ----
@@ -6,6 +11,9 @@ ___B___
 ----
 ___C___
 ----
+**CLUB** = Conjunto de pessoas que apresentam o mesmo comportamento e a mesma atitude, e com um objetivo comum que condiciona a coesão de seus membros
+
+**COMMUNITY** = Agregado de CLUBS que possuam um ou mais fatores em comum
 ___D___
 ----
 ___E___
@@ -14,6 +22,7 @@ ___F___
 ----
 ___G___
 ----
+**GATHERER** = usuário dono de um CLUB
 ___H___
 ----
 ___I___
