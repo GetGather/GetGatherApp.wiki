@@ -69,7 +69,10 @@ h2. 5. Recursos do Produto
 * Inscrição em novos grupos
 * Sugestão de novos grupos
 * Acompanhamento dos grupos inscritos
+* Conversar com grupo
+
 
 h2. 6. Outros Requisitos do Produto
 
-* Outros requisitos 1
+* O sistema deve funcionar na plataforma android
+* O sistema deve alertar o usuario que não há conexão de dados
