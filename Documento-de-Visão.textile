@@ -55,11 +55,12 @@ O aplicativo GetGather funciona como um facilitador que permite o usuário a enc
 
 h3. 4.1. Perspectiva do Produto
 
-Descrição do produto
+Existem alguns aplicativos de encontro de grupos existentes no mercado, como, por exemplo, o "Meetup". O diferencial do GetGather é o fato de usar um algoritmo com base na localização e comunidades do usuários.
 
 h3. 4.2. Suposições e Dependências
 
-Suposições e dependências do produto
+O sistema depende que o usuário possua uma conexão ativa com a internet. Outra dependência do sistema também é que o dispositivo móvel esteja com seu localizador(GPS) ativo.
+Como o aplicativo é colaborativo, o número de eventos encontrados depende exclusivamente do uso do mesmo pelos usuários no local.  
 
 h2. 5. Recursos do Produto
 
