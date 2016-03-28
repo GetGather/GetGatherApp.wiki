@@ -5,5 +5,5 @@
 ## "Especificação UC01":https://github.com/GetGather/GetGatherApp/wiki/Home
 # "Glossário":https://github.com/GetGather/GetGatherApp/wiki/Gloss%C3%A1rio
 # "Especificação Suplementar":https://github.com/GetGather/GetGatherApp/wiki/Home
-# "Documento de Regras de Negócio":https://github.com/GetGather/GetGatherApp/wiki/Home
+# "Documento de Regras de Negócio":https://github.com/GetGather/GetGatherApp/wiki/Documento-de-Regras-de-Neg%C3%B3cio
 
