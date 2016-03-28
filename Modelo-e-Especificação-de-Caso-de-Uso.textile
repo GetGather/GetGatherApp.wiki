@@ -1,0 +1,23 @@
+h1. Modelo e Especificação de Caso de Uso
+
+h2. Histórico de Revisões
+
+|_.Versão|_.Data|_.Descrição|_.Autor|
+|1.0|28/03/2016|Criação do documento|Nicolas Boarin|
+
+h2. 1. Introdução
+
+O modelo de caso de uso ilustra as funções ao qual o sistema pretende possuir. Também serve de apoio para a análise , design e teste do software.
+
+h3. 1.1 Identificação dos Atores
+
+h3. 1.1 Identificação dos Casos de Uso
+
+|_.Id|_.Nome|
+|UC01| User Case 1|
+
+h2. 2. Diagrama de Caso de Uso
+
+Insira imagem do Diagrama de Caso de Uso
+
+h2. 3. Especificação dos Casos de Uso
