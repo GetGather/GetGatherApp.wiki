@@ -2,9 +2,9 @@
 
 <h2> Histórico de Revisões</h2>
 
-|_.Versão|_.Data|_.Descrição|_.Autor|
+|_.Versão|_.Data|_.Descrição|_.Autor| 
 |1.0|14/03/2016|Desenho do protótipo|Atilla Gallio|
-|1.1|28/03/2016|Descrição das funções|Atilla Gallio|
+|1.1|28/03/2016|Descrição das funções|Atilla Gallio| 
 
 h2. Tela Inicial
 
