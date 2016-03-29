@@ -12,10 +12,10 @@ Este documento serve para demonstrar as regras criadas pelo cliente que o sistem
 
 h2. 2. Definição das Regras de Negócio
 
-RN01 - Communities
+h3. RN01 - Communities
 
 O sistema não deve aceitar communities com caracteres especiais em seu nome e que excedam um total de 50 caracteres. As communities são criadas quando 10 Clubs são tageados com tags iguais. A community recebe o nome da Tag.
 
-RN02 - Clubs
+h3. RN02 - Clubs
 
 O sistema não deve aceitar clubs com caracteres especiais em seu nome e que excedam um total de 50 caracteres. Os únicos que podem alterar configurações dos clubs são os gatheres. Cada clubs deve ter unicamente um gatherer.
