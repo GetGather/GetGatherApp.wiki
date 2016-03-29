@@ -5,6 +5,7 @@
 
 |_.Versão|_.Data|_.Descrição|_.Autor|
 |1.0|28/03/2016|Criação do documento|Nicolas Boarin|
+|1.1|28/03/2016|Adicionando Termos|Atilla Gallio|
 
 h2. A
 
@@ -12,9 +13,11 @@ h2. B
 
 h2. C
 
-**CLUB** = Conjunto de pessoas que apresentam o mesmo comportamento e a mesma atitude, e com um objetivo comum que condiciona a coesão de seus membros
+**CLUB** = conjunto de pessoas que apresentam o mesmo comportamento e a mesma atitude, e com um objetivo comum que condiciona a coesão de seus membros
 
-**COMMUNITY** = Agregado de CLUBS que possuam um ou mais fatores em comum
+**COMMUNITY** = agregado de CLUBS que possuam um ou mais fatores em comum
+
+**CHAT** = forma de comunicação a distância, utilizando computadores ligados à internet, na qual o que se digita no teclado de um deles aparece em tempo real no vídeo de todos os participantes do bate-papo
 
 h2. D
 
@@ -53,6 +56,8 @@ h2. R
 h2. S
 
 **SMARTPHONE** = é um telemóvel (celular, no Brasil) que combina recursos com computadores pessoais, com funcionalidades avançadas que podem ser estendidas por meio de programas executados por seu sistema operacional (OS), chamados de aplicativos.
+
+**SWIPE** = termo utilizado em programação mobile que significa o ato de deslizar o dedo 
 
 h2. T
 
