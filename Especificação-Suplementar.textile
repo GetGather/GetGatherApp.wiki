@@ -4,6 +4,8 @@ h2. Histórico de Revisões
 
 |_.Versão|_.Data|_.Descrição|_.Autor|
 |1.0|28/03/2016|Criação do documento|Nicolas Boarin|
+|1.1|28/03/2016|Adição do Furps+|Átilla Gallio|
+
 
 h2. 1. Introdução
 
@@ -44,13 +46,20 @@ h2. 2. Funcionalidade
 
 2.6 O usuário poderá mover os clubs através do swipe com os dedos.
  
-
 h2. 3. Usabilidade
+
+3.1 O sistema deixará o usuário voltar aos clubs que ele ja deu swipe.
+
+3.2 As cores do aplicativo serão padronizadas em tons de azul e roxo.
 
 h2. 4. Confiabilidade
 
-h2. 5. Desempenho
+4.1 O Login será autorizado pelo plugin do facebook.
 
+h2. 5. Desempenho
+  
 h2. 6. Capacidade de Suporte
+
+6.1 O aplicativo será compativel com dispositivos móveis android / iOS.
 
 h2. 7. + 
