@@ -7,51 +7,68 @@
 |1.0|28/03/2016|Criação do documento|Nicolas Boarin|
 |1.1|28/03/2016|Adicionando Termos|Atilla Gallio|
 
-h2. Tela Inicial
+h2. A
 
-!https://github.com/GetGather/GetGatherApp/blob/master/ImagesWiki/paper%20prototype/1.png!
+h2. B
 
-Tela Inicial do aplicativo, vista enquanto ocorre o carregamento do mesmo.
+h2. C
 
-h2. Escolha das opções
+**CLUB** = conjunto de pessoas que apresentam o mesmo comportamento e a mesma atitude, e com um objetivo comum que condiciona a coesão de seus membros
 
-!https://github.com/GetGather/GetGatherApp/blob/master/ImagesWiki/paper%20prototype/4.png!
+**COMMUNITY** = agregado de CLUBS que possuam um ou mais fatores em comum
 
-A tela Inicial é redirecionada para esta tela onde nela o usuário pode escolher o que ele quer fazer.
-A ordem é a seguinte (de cima para baixo): Ver profile do usuário, procurar clubs perto, listar as communities existentes, ver os clubs que participa, e configurações.
- 
-h2. Procurar clubs
+**CHAT** = forma de comunicação a distância, utilizando computadores ligados à internet, na qual o que se digita no teclado de um deles aparece em tempo real no vídeo de todos os participantes do bate-papo
 
-!https://github.com/GetGather/GetGatherApp/blob/master/ImagesWiki/paper%20prototype/2.png!
+h2. D
 
-Nessa tela o usuário pode ver uma lista com os clubs sugeridos para ele participar. A tela mostra informações resumidas sobre a distancia do club para si e communities que aquele club faz parte. Com o swipe dos dedos o usuário pode ver outros clubs. O botão inferior esquerdo é usado para confirmar a participação no club, o botão do meio para ver mais informações sobre o club, e o botão da direita para recusar aquele determinado club.
+h2. E
 
-h2. Info sobre o club
+h2. F
 
- !https://github.com/GetGather/GetGatherApp/blob/master/ImagesWiki/paper%20prototype/3.png! 
+h2. G
 
-Aqui é mostrado com mais detalhes as informações sobre determinado club, como, por exemplo, um mapa com a localização e fotos do mesmo. A # representa as communities que aquele club faz parte. Também é possível ver o número de membros participantes e um icone de cada um.
+**GATHERER** = usuário dono de um CLUB
 
-h2. Lista de Communities
+h2. H
 
- !https://github.com/GetGather/GetGatherApp/blob/master/ImagesWiki/paper%20prototype/5.png! 
+h2. I
 
-Nessa tela é possivel ver a lista de todas as communities existentes. É possível clicar em alguma para exibir mais infos sobre.
+h2. J
 
-h2. Infos sobre uma Community
+h2. K
 
- !https://github.com/GetGather/GetGatherApp/blob/master/ImagesWiki/paper%20prototype/6.png! 
+h2. L
 
-Aqui é mostrado as informações mais detalhadas sobre uma community, como o número de pessoas que participam dela, a descrição e fotos. Também é possível participar de uma community para priorizar os clubs da mesma. Por fim, ao clicar nos quadrados, a tela é redirecionada para uma lista de clubs daquela community apenas.
+h2. M
 
-h2. Clubs do usuário
+h2. N
 
- !https://github.com/GetGather/GetGatherApp/blob/master/ImagesWiki/paper%20prototype/8.png! 
+h2. O
 
-Aqui é possivel ver uma lista com todos os clubs que o usuário se juntou. Se clicado o usuário é redirecionado para a pagina daquele club.
+h2. P
 
-h2. Chat
+h2. Q
 
- !https://github.com/GetGather/GetGatherApp/blob/master/ImagesWiki/paper%20prototype/9.png!
+h2. R
 
-Tela de chat para a conversa entre os membros de um determinado club.
+**REDES SOCIAIS** =  é uma estrutura social composta por pessoas ou organizações, conectadas por um ou vários tipos de relações, que compartilham valores e objetivos comuns.
+
+h2. S
+
+**SMARTPHONE** = é um telemóvel (celular, no Brasil) que combina recursos com computadores pessoais, com funcionalidades avançadas que podem ser estendidas por meio de programas executados por seu sistema operacional (OS), chamados de aplicativos.
+
+**SWIPE** = termo utilizado em programação mobile que significa o ato de deslizar o dedo 
+
+h2. T
+
+h2. U
+
+h2. V
+
+h2. W
+
+h2. X
+
+h2. Y
+
+h2. Z
