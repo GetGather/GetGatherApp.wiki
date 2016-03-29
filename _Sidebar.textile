@@ -8,4 +8,4 @@
 # "Documento de Regras de Negócio":https://github.com/GetGather/GetGatherApp/wiki/Documento-de-Regras-de-Neg%C3%B3cio
 
 *Fase de Elaboração*
-# "Protótipo Inicial":https://github.com/GetGather/GetGatherApp/wiki/Protóripo-Inicial
+# "Protótipo Inicial":https://github.com/GetGather/GetGatherApp/wiki/Protótipo-Inicial
