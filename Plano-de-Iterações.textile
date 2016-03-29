@@ -16,7 +16,7 @@ O 'Plano de Iterações' tem como finalidade descrever as atividades feitas e pr
 
 h3. 1.2 Escopo
 
-GatGather é um projeto realizado na disciplina de Desenho de Software sendo ministrada pela professora Milene Serrano (UNB - Gama 'FGA'). Este é o plano de iteração que constará as atividades feitas ou previstas durante a matéria, iniciada no 1º semestre de 2016.
+GetGather é um projeto realizado na disciplina de Desenho de Software sendo ministrada pela professora Milene Serrano (UNB - Gama 'FGA'). Este é o plano de iteração que constará as atividades feitas ou previstas durante a matéria, iniciada no 1º semestre de 2016.
 
 h2. 2. Plano
     
