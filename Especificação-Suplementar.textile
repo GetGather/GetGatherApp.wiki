@@ -1,0 +1,43 @@
+h1. Especificação Suplementar
+
+h2. Histórico de Revisões
+
+|_.Versão|_.Data|_.Descrição|_.Autor|
+|1.0|28/03/2016|Criação do documento|Nicolas Boarin|
+
+h2. 1. Introdução
+
+h3. 1.1. Finalidade
+
+Este documento tem como fim mostrar uma visão geral do aplicativo a ser desenvolvido, mostrando tanto os requisitos funcionais, como os não funcionais que se enquadrem nas regras da FURPS+.
+
+|_.Sigla|_.Nome|
+|F| Funcionalidade|
+|U| Usabilidade|
+|R| Confiabilidade|
+|P| Desempenho|
+|S| Capacidade de Suporte|
+|/4.+|Restrições de Design|
+|Requisitos de Implementação|
+|Requisitos de Interface|
+|Requisitos Físicos|
+
+h3. 1.2. Escopo
+
+Este documento tem como fim de dar um suporte ao time de desenvolvimento do projeto GetGather, um aplicativo para sistemas mobile de encontro de pessoas / grupos de interesses similares.
+
+h3. 1.3. Visão Geral
+
+O documento está organizado de modo a qual cada área da FURPS+ mostra seus respectivos requisitos.
+
+h2. 2. Funcionalidade
+
+h2. 3. Usabilidade
+
+h2. 4. Confiabilidade
+
+h2. 5. Desempenho
+
+h2. 6. Capacidade de Suporte
+
+h2. 7. + 
