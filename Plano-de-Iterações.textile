@@ -33,6 +33,8 @@ h2. 2. Plano
 |Conceber 'Diagrama de Casos de Uso'|Levi|
 |Produzir 'Especificação Suplementar'|Nicolas|
 |Criar 'Documento de Regras de Negócio'|Matheus|
+|_. Fase: |_\2. Elaboração|
+|_/3. Atividades: |Criar prototipo de papel|Átilla|
 
 |_\3. Iteração 2 - 29/03/2016 a 12/04/2016 |
 |_\3. Semana 3|
