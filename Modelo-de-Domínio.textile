@@ -11,4 +11,6 @@ O modelo de domínio é um modelo estático que descreve as entidades de um dom�
 
 h2. 2. Diagrama de Modelo de Dominio
 
+Obs: Os elementos contidos após os nomes (" :() void ") são gerados automaticamente pela ferramenta Astah Professional. Os integrantes do grupo tem consciência de que o uso de tais caracteres acarretam em um entendimento indevido do diagrama.
+ 
 !https://github.com/GetGather/GetGatherApp/blob/Demo/ImagesWiki/Diagrams/Modelo%20de%20Dominio.png(Modelo de Domínio GetGather)!
