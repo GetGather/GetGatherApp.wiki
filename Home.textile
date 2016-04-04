@@ -5,6 +5,8 @@ h1. O que é
 
 GetGather é um aplicativo para android e IOS que facilita o encontro de grupos e comunidades perto do usuário.
 Ele está sendo desenvolvido durante a disciplina de Desenho de Software 2016-1 na Universidade de Brasilia, FGA.
+
+
 ***
 
 h1. Quem desenvolve
