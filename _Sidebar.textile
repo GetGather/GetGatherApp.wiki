@@ -9,6 +9,8 @@
 
 *Fase de Elaboração*
 # "Protótipo Inicial":https://github.com/GetGather/GetGatherApp/wiki/Protótipo-Inicial
+# "Protótipo Photoshop":https://github.com/GetGather/GetGatherApp/wiki/Protótipo-Photoshop
 # "Diagramas de Sequência":https://github.com/GetGather/GetGatherApp/wiki/Diagramas-de-Sequ%C3%AAncia
 # "Modelo de Dominio":https://github.com/GetGather/GetGatherApp/wiki/Modelo-de-Dom%C3%ADnio
 # "Framework I*":https://github.com/GetGather/GetGatherApp/wiki/Framework-I
+
