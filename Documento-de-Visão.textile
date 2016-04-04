@@ -33,6 +33,7 @@ h3. 3.1. Resumo dos Envolvidos
 |Desenvolvedores|Equipe responsável por desenvolver a solução tecnológica|Desenvolver solução tecnológica |
 |/2. Orientador|/2. Pessoa responsável por auxiliar o projeto do grupo|Participar ativamente com criticas e sugestões de melhoria para a aplicação|
 | Avalia o desempenho do time de desenvolvimento |
+
 h3. 3.2. Resumo dos Usuários
 
 |_.Nome|_.Descrição|_.Responsabilidades|
