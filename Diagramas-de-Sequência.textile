@@ -1,0 +1,16 @@
+h1. Diagramas de Sequência
+
+h2. Histórico de Revisões
+
+|_.Versão|_.Data|_.Descrição|_.Autor|
+|1.0|03/04/2016|Criação do documento|Nicolas Boarin|
+
+h2. Introdução
+
+Este documento tem como fim mostrar como é determinado o fluxo de um certo caso de uso do aplicativo "GetGather".
+
+Em cada implementação de um caso de uso (seja em uma ou mais iterações) este documento será atualizado com o diagrama de tal caso de uso.
+
+h3. Diagrama de Sequência "Ainda a Enumerar" - Fazer Login
+
+!http://i.imgur.com/wPZbKp9.png!
