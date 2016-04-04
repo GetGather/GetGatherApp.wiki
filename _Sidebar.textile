@@ -9,4 +9,4 @@
 
 *Fase de Elaboração*
 # "Protótipo Inicial":https://github.com/GetGather/GetGatherApp/wiki/Protótipo-Inicial
-# "Modelo de Dominio":
+# "Modelo de Dominio":https://github.com/GetGather/GetGatherApp/wiki/Modelo-de-Dom%C3%ADnio
