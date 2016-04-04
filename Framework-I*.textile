@@ -1,0 +1,12 @@
+h1. Framework I*
+
+h2. Histórico de Revisões
+
+|_.Versão|_.Data|_.Descrição|_.Autor|
+|1.0|03/04/2016|Criação do documento|Levi Moraes|
+
+h2. 1. Diagrama Framework I*
+
+O Framework I* tem como objetivo facilitar o entendimento do relacionamento entre atores organizacionais. O framework modela as metas, recursos e tarefas de atores específicos do sistema. No caso do GetGather os atores organizacionais encontrados foram os Usuários, os Clubs e as Communities que compartilham entre si metas, atividades e recursos como pode ser visto no diagrama abaixo.
+
+!https://github.com/GetGather/GetGatherApp/blob/Demo/ImagesWiki/Diagrams/Framework%20I*.png! 
