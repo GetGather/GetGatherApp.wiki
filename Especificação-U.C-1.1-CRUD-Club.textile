@@ -1,0 +1,25 @@
+# Caso de Uso 1.1
+
+|_.Caso de Uso|UC 1.1 - CRUD Club|
+|_.Objetivo| Usuario poder cadastrar, alterar, remover e ver um Club|
+|_.Atores|Usuário|
+|_.Prioridade|Alta|
+|_.Pré-Condições|Ter conexão estável com internet|
+|_.Pós-Condições|Ter uma club no Sistema e ser possível exclui-la ou altera-la|
+|_.Fluxo Principal| 1. Clicar em My Clubs
+2. Clicar no simbolo de "+" para criar uma Club
+3. Digitar nos campos indicados
+4. Salvar a Club
+5. Caso de uso se Encerra|
+|_/11.Fluxo Alternativo|_.Na Etapa 2 - Ver Informações do Club|
+|2.1.1 Clicar em uma Club listada|
+|2.1.2 Ver informações da Club|
+|_.Na Etapa 2 - Deletar Club|
+|2.2.1 Clicar em uma Club listada|
+|2.2.2 Clicar em "Deletar Club"|
+|_.Na Etapa 2 - Editar informações de um Club|
+|2.3.1 Clicar em uma Club listada|
+|2.3.2 Clicar em "Editar Club"|
+|2.3.3 Fazer edições planejadas|
+|2.3.4 Clicar no botão "Salvar"|
+|_.Fluxo de Exceção| Na etapa 2 caso o usuário coloque um nome de usuario ou senha incorreta ele volta para o campo 2 novamente até que seja colocado um nome e senha corretos|
