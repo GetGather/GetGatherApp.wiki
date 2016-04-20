@@ -16,10 +16,10 @@
 |2.1.2 Ver informações da Club|
 |_.Na Etapa 2 - Deletar Club|
 |2.2.1 Clicar em uma Club listada|
-|2.2.2 Clicar em "Deletar Club"|
+|2.2.2 Clicar em "Delete Club"|
 |_.Na Etapa 2 - Editar informações de um Club|
 |2.3.1 Clicar em uma Club listada|
-|2.3.2 Clicar em "Editar Club"|
+|2.3.2 Clicar em "Edit Club"|
 |2.3.3 Fazer edições planejadas|
-|2.3.4 Clicar no botão "Salvar"|
+|2.3.4 Clicar no botão "Save"|
 |_.Fluxo de Exceção| Na etapa 2 caso o usuário coloque um nome de usuario ou senha incorreta ele volta para o campo 2 novamente até que seja colocado um nome e senha corretos|
