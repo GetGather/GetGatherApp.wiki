@@ -2,7 +2,8 @@
 # "Documento de Visão":https://github.com/GetGather/GetGatherApp/wiki/Documento-de-Visão
 # "Plano de Iteração":https://github.com/GetGather/GetGatherApp/wiki/Plano-de-Iterações
 # "Modelo e Especificação de Caso de Uso":https://github.com/GetGather/GetGatherApp/wiki/Modelo-e-Especifica%C3%A7%C3%A3o-de-Caso-de-Uso
-## "Especificação UC01":https://github.com/GetGather/GetGatherApp/wiki/Home
+## "Especificação UC01":https://github.com/GetGather/GetGatherApp/wiki/Especificação-U.C-1---Fazer-Login
+## "Especificação UC 1.1":https://github.com/GetGather/GetGatherApp/wiki/Especificação-U.C-1---Fazer-Login
 # "Glossário":https://github.com/GetGather/GetGatherApp/wiki/Gloss%C3%A1rio
 # "Especificação Suplementar":https://github.com/GetGather/GetGatherApp/wiki/Especifica%C3%A7%C3%A3o-Suplementar
 # "Documento de Regras de Negócio":https://github.com/GetGather/GetGatherApp/wiki/Documento-de-Regras-de-Neg%C3%B3cio
@@ -13,4 +14,3 @@
 # "Diagramas de Sequência":https://github.com/GetGather/GetGatherApp/wiki/Diagramas-de-Sequ%C3%AAncia
 # "Modelo de Dominio":https://github.com/GetGather/GetGatherApp/wiki/Modelo-de-Dom%C3%ADnio
 # "Framework I*":https://github.com/GetGather/GetGatherApp/wiki/Framework-I
-
