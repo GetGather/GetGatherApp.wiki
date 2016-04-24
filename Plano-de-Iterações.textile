@@ -52,14 +52,14 @@ h2. 2. Plano
 |_. Atividade: |Extrair e analisar métricas|Matheus|
 
 |_\3. Iteração 3 - 13/04/2016 a 27/04/2016 |
-|_\3. Semana 3|
+|_\3. Semana 5|
 |_. Fase: |_\2. Elaboração|
 |_/3. Atividades: |Criar 'Documento de Arquitetura'|Levi|
 |Elaborar 'Diagrama Entidade Relacionamento'|Matheus|
 |Especificar 'Caso de Uso'|Levi|
 |_. Fase: |_\2. Construção|
 |_. Atividade: |Criar página inicial do aplicativo|Átilla|
-|_\3. Semana 4|
+|_\3. Semana 6|
 |_. Fase: |_\2. Elaboração|
 |_/2. Atividades: |Elaborar Plano de Contratação|Átilla|
 |Elaborar Documento de Arquitetura|Nicolas|
