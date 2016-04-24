@@ -23,6 +23,6 @@ h2. 4. Visão de Implementação
 h3. 4.1 Modelo de Banco de Dados
 
 
-h3. 4.2 Diagrama de Classes de Domínio
+h3. 4.2 Diagrama de Classes
 
 h3. 4.3 Visão de Casos de Uso
