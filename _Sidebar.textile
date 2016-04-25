@@ -17,4 +17,4 @@
 # "Diagrama de Classe":https://github.com/GetGather/GetGatherApp/wiki/Diagrama-de-Classe
 
 *Documento de Controle*
-# "Metricas":https://github.com/GetGather/GetGatherApp/wiki/Diagrama-de-Classe
+# "Metricas":https://github.com/GetGather/GetGatherApp/wiki/Metricas-Extraidas
