@@ -3,18 +3,19 @@ h1. Histórico de Revisões
 |_.Versão|_.Data|_.Descrição|_.Autor|
 |1.0|21/03/2016|Criação do documento|Levi Moraes|
 
+h1. Contrato de Operações
 
-
-h1. Caso de Uso 1
+h2. Fazer Login
 
 |_.Caso de Uso|UC 1 - Fazer Login|
 |_.Objetivo| Usuário poder realizar Login|
-|_.Atores|Usuário|
-|_.Prioridade|Baixa|
+|_.Tipo|Sistema|
+|_.Referências Cruzada|Baixa|
+|_.Anotações| |
+|_.Exceções|1.Caso o usuário não esteja cadastrado 
+2.Senha incorreta|
+|_.Saída|Autenticação do Usuário |
 |_.Pré-Condições|Ter conexão estável com internet|
 |_.Pós-Condições|Estar logado com seu usuário no sistema|
-|_.Fluxo Principal| 1. Clicar no campo de login
-2. Colocar nome de usuario e senha e clicar no botão enviar
-3. Caso de uso se encerra|
-|_.Fluxo Alternativo| Não Existe|
-|_.Fluxo de Exceção| Na etapa 2 caso o usuário coloque um nome de usuario ou senha incorreta ele volta para o campo 2 novamente até que seja colocado um nome e senha corretos|
+
+
