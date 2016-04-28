@@ -15,7 +15,7 @@
 # "Modelo de Dominio":https://github.com/GetGather/GetGatherApp/wiki/Modelo-de-Dom%C3%ADnio
 # "Framework I*":https://github.com/GetGather/GetGatherApp/wiki/Framework-I
 # "Diagrama de Classe":https://github.com/GetGather/GetGatherApp/wiki/Diagrama-de-Classe
-# "Contrato de Operação":https://github.com/GetGather/GetGatherApp/wiki/Diagrama-de-Classe
+# "Contrato de Operação":https://github.com/GetGather/GetGatherApp/wiki/Contrato-de-Operação
 
 *Documento de Controle*
 # "Metricas":https://github.com/GetGather/GetGatherApp/wiki/Metricas-Extraidas
