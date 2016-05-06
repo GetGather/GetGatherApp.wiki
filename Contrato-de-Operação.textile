@@ -10,12 +10,32 @@ h2. Fazer Login
 |_.Caso de Uso|UC 1 - Fazer Login|
 |_.Objetivo| Usuário poder realizar Login|
 |_.Tipo|Sistema|
-|_.Referências Cruzada|Baixa|
+|_.Referências Cruzada|UC 1.1- Crud Club|
 |_.Anotações| |
 |_.Exceções|1.Caso o usuário não esteja cadastrado 
 2.Senha incorreta|
 |_.Saída|Autenticação do Usuário |
 |_.Pré-Condições|Ter conexão estável com internet|
 |_.Pós-Condições|Estar logado com seu usuário no sistema|
+
+
+
+h2. Crud Club
+
+|_.Caso de Uso|UC 1.1 - Crud Club|
+|_.Objetivo| Criar, Alterar, Ver e Remover uma Club|
+|_.Tipo|Sistema|
+|_.Referências Cruzada|UC 1.1.1- Filtrar Club
+UC 1.1.2- Conversar com Club
+UC 1.1.3- Inscrever em Event
+UC 1.2.1- Listar Clubs que participo em Communities |
+|_.Anotações|Utilzar os campos descritos em RN-02 |
+|_.Exceções|1.Usuário não estar logado
+2.Nome de Club já existente|
+|_.Saída|Club criada passivel de remoção, alteração e visualização|
+|_.Pré-Condições|1.Ter conexão estável com internet
+2.Estar logado|
+|_.Pós-Condições|1.Ter uma CRUD cadastrada no banco de dados
+2.A CRUD cadastrada deve pertencer somente a um único gatherer|
 
 
