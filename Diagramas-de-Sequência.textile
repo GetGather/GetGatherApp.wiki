@@ -11,6 +11,6 @@ Este documento tem como fim mostrar como é determinado o fluxo de um certo caso
 
 Em cada implementação de um caso de uso (seja em uma ou mais iterações) este documento será atualizado com o diagrama de tal caso de uso.
 
-h3. Diagrama de Sequência "Ainda a Enumerar" - Fazer Login
+h3. Diagrama de Sequência UC-1 - Fazer Login
 
 !http://i.imgur.com/wPZbKp9.png!
