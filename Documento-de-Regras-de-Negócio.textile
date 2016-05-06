@@ -4,7 +4,8 @@ h2. Histórico de Revisões
 
 |_.Versão|_.Data|_.Descrição|_.Autor|
 |1.0|28/03/2016|Criação do documento|Nicolas Boarin|
-|1.0|28/03/2016|Definição das regras de negocio|Levi Moraes|
+|1.1|28/03/2016|Definição das regras de negocio|Levi Moraes|
+|1.2|28/03/2016|Acrescentando RN 03 e 04|Levi Moraes|
 
 h2. 1. Introdução
 
@@ -19,3 +20,7 @@ O sistema não deve aceitar communities com caracteres especiais em seu nome e q
 h3. RN02 - Clubs
 
 O sistema não deve aceitar clubs com caracteres especiais em seu nome e que excedam um total de 50 caracteres. Os únicos que podem alterar configurações dos clubs são os gatheres. Cada clubs deve ter unicamente um gatherer.
+
+h3. RN03 - Itens Club
+
+Clubs devem possuir os seguintes atributos: nome, gatherer, users.
