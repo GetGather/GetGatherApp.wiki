@@ -84,12 +84,12 @@ De maneira ampla Design Patterns são soluções encontradas pela comunidade de 
 <table>
 <tr> 
 	<td> <b>Fator de Significância Arquitetural</b> </td>
-	<td> Criação de uma instancia unica para conexão com banco de dados, utilzando de um reaproveitamento de instancias </td> 
+	<td> Direcionar rotas das paginas </td> 
 </tr>
 
 <tr>
     <td> <b>Solucao</b> </td>
-    <td> Aplicação de um padrão <b>Singleton</b> que gerencia o processo de instanciações de objetos</td>
+    <td> Aplicação de um padrão <b>Facade</b> que gerencia o processo de instanciações de objetos</td>
 </tr>
 
 <tr>
