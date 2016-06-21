@@ -2,34 +2,104 @@
 De maneira ampla Design Patterns são soluções encontradas pela comunidade de software para problemas recorrentes. O foco destes padrões esta na reutilização e modularização do software
 
 
-<table>
-	<tr> 
-        <td> Fator de Significaria Arquitetural </td> 
-	<td>Solução </td>
-	<td> Pendencias </td>
-	<td> Alternativas </td>
-	</tr>
 
-        <tr>
-           <td> Solucao
-        </tr>
+## Singleton
+
+<table>
+<tr> 
+	<td> <b>Fator de Significância Arquitetural</b> </td>
+	<td> Criação de uma instancia unica para conexão com banco de dados, utilzando de um reaproveitamento de instancias </td> 
+</tr>
+
+<tr>
+    <td> <b>Solucao</b> </td>
+    <td> Aplicação de um padrão <b>Singleton</b> que gerencia o processo de instanciações de objetos</td>
+</tr>
+
+<tr>
+	<td> <b>Pendencias</b> </td>
+	<td> Nenhuma</td>
+</tr>
+
+<tr>
+	<td><b>Alternativas</b></td>
+	<td> Criar um método que verifique a quantidade de instancias correntes durante a execução do projeto e se necessario apagar </td>
+</tr>
 
 </table>
 
 
-## Singleton
-### Aplicação
-* Sempre que  for necessário a criar uma única instancia de uma classe
-
-
 ## Observer
-### Aplicação
-* Definir uma dependência um-para-muitos entre objetos, de modo que quando um objeto muda de estado, todos os seus dependentes são notificados e atualizados automaticamente.
+
+<table>
+<tr> 
+	<td> <b>Fator de Significância Arquitetural</b> </td>
+	<td> Acompanhar a mudança de localização do usuário em tempo real e repassar as alterações para o aplicativo </td> 
+</tr>
+
+<tr>
+    <td> <b>Solucao</b> </td>
+    <td> Aplicação de um padrão <b>Observer</b> que acompanha as alterações de objetos </td>
+</tr>
+
+<tr>
+	<td> <b>Pendencias</b> </td>
+	<td> Nenhuma</td>
+</tr>
+
+<tr>
+	<td><b>Alternativas</b></td>
+	<td> Utilizar métodos da própria linguagem que utilizam do princípios do padrão Observer </td>
+</tr>
+
+</table>
 
 ## Prototype
-### Aplicação
-* Especificar o tipo de objetos para criar usando uma instância de modelo e criar novos objetos copiando este protótipo.
+
+<table>
+<tr> 
+	<td> <b>Fator de Significância Arquitetural</b> </td>
+	<td> Criação de diversos Clubs que são iguais/semelhantes </td> 
+</tr>
+
+<tr>
+    <td> <b>Solucao</b> </td>
+    <td> Aplicação de um padrão <b>Prototype</b> que é um padrão de criação de objetos cujo foco esta em criar objetos semelhantes</td>
+</tr>
+
+<tr>
+	<td> <b>Pendencias</b> </td>
+	<td> Nenhuma</td>
+</tr>
+
+<tr>
+	<td><b>Alternativas</b></td>
+	<td> Criar objetos da maneira tradicional passando os mesmos atributos a todos os objetos </td>
+</tr>
+
+</table>
 
 ## Facade
-### Aplicação
-* Fornecer uma interface unificada para um conjunto de interfaces em um subsistema. Facade define uma interface de nível mais elevado que faz com que o subsistema mais fácil de usar.
+
+<table>
+<tr> 
+	<td> <b>Fator de Significância Arquitetural</b> </td>
+	<td> Criação de uma instancia unica para conexão com banco de dados, utilzando de um reaproveitamento de instancias </td> 
+</tr>
+
+<tr>
+    <td> <b>Solucao</b> </td>
+    <td> Aplicação de um padrão <b>Singleton</b> que gerencia o processo de instanciações de objetos</td>
+</tr>
+
+<tr>
+	<td> <b>Pendencias</b> </td>
+	<td> Nenhuma</td>
+</tr>
+
+<tr>
+	<td><b>Alternativas</b></td>
+	<td> Criar um método que verifique a quantidade de instancias correntes durante a execução do projeto e se necessario apagar </td>
+</tr>
+
+</table>
