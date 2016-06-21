@@ -2,6 +2,21 @@
 De maneira ampla Design Patterns são soluções encontradas pela comunidade de software para problemas recorrentes. O foco destes padrões esta na reutilização e modularização do software
 
 
+<table>
+	<tr> 
+        <td> Fator de Significaria Arquitetural </td> 
+	<td>Solução </td>
+	<td> Pendencias </td>
+	<td> Alternativas </td>
+	</tr>
+
+        <tr>
+           <td> Solucao
+        </tr>
+
+</table>
+
+
 ## Singleton
 ### Aplicação
 * Sempre que  for necessário a criar uma única instancia de uma classe
