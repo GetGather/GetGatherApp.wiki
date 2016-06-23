@@ -35,13 +35,9 @@ h2. 4. Visão de Implementação
 
 A visão da implementação é uma das cinco visões de arquitetura de um sistema. As outras visões de arquitetura são a visão lógica, a visão de caso de uso, a visão de processos e a visão de implantação. A finalidade da visão de implementação é captar as decisões de arquitetura tomadas para a implementação.[3] - http://www.wthreex.com/rup/process/workflow/implemen/co_impvw.htm
 
-h3. 4.1 Modelo de Banco de Dados
 
-h3. 4.2 Diagrama de Classes
 
-!http://i.imgur.com/rWo8rak.png(Class Diagram)!
-
-h3. 4.3 Visão de Casos de Uso
+h2. 5. Visão de Casos de Uso
 
 !https://github.com/GetGather/GetGatherApp/blob/master/ImagesWiki/Diagrams/UseCase%20Diagram0.jpg(Diagrama de Classe)!
 
@@ -50,5 +46,11 @@ h2. 5. Visão de Implantação
 !http://i65.tinypic.com/6giv85.png(Diagrama de Implantação)!
 
 h2. 6. Visão Lógica
+
+h3. 6.1 Modelo de Banco de Dados
+
+h3. 6.2 Diagrama de Classes
+
+!http://i.imgur.com/rWo8rak.png(Class Diagram)!
 
 h2. 7. Visão de Processos
