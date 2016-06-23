@@ -47,6 +47,8 @@ h3. 4.3 Visão de Casos de Uso
 
 h2. 5. Visão de Implantação
 
+!http://i65.tinypic.com/6giv85.png(Diagrama de Implantação)!
+
 h2. 6. Visão Lógica
 
 h2. 7. Visão de Processos
