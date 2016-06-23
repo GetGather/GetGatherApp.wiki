@@ -39,7 +39,7 @@ h3. 4.1 Modelo de Banco de Dados
 
 h3. 4.2 Diagrama de Classes
 
-![Diagrama de Classe V1.1](http://i.imgur.com/rWo8rak.png)
+!http://i.imgur.com/rWo8rak.png(Class Diagram)!
 
 h3. 4.3 Visão de Casos de Uso
 
