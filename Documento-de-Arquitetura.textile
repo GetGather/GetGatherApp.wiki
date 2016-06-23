@@ -39,6 +39,8 @@ h3. 4.1 Modelo de Banco de Dados
 
 h3. 4.2 Diagrama de Classes
 
+![Diagrama de Classe V1.1](http://i.imgur.com/rWo8rak.png)
+
 h3. 4.3 Visão de Casos de Uso
 
 h2. 5. Visão de Implantação
@@ -46,4 +48,3 @@ h2. 5. Visão de Implantação
 h2. 6. Visão Lógica
 
 h2. 7. Visão de Processos
-
