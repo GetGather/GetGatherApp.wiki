@@ -12,7 +12,7 @@ A finalidade do “Documento de Arquitetura de Software - DAS” é definir um m
 arquitetural para ser aplicado ao desenvolvimento de projetos de software, bem como
 reunir todas as informações necessárias ao controle das atividades de Arquitetura, oferecendo
 uma visão macro dos requisitos arquiteturais e não funcionais para suportar o
-desenvolvimento dos projetos e seu posterior acoplamento a outras plataformas [1].
+desenvolvimento dos projetos e seu posterior acoplamento a outras plataformas [1] - http://www.facima.edu.br/instituto/arquivos/Anexo_I_DAS-%20Documento_de_Arquitetura_de_Software.pdf.
 
 h2. 2.	Introdução
 
@@ -29,13 +29,21 @@ h3. 3.1 Representação em pacotes e camadas
 
 h3. 3.2 Restrições e Tecnologias utilizadas
 
-Meteor is a full-stack JavaScript framework. It runs on both the client and the server. The client communicates with the server using a protocol called DDP.DDP is a tiny protocol, which is optimized for real-time communication. It can be implemented over any duplex transport. The current implementation is built on top of SockJS, which is a WebSocket emulation transport.
+Meteor é um framework JavaScript full-stack. Ele é executado no cliente eo servidor. O cliente se comunica com o servidor usando um protocolo chamado DDP.DDP é uma pequena protocolo, que é otimizada para comunicação em tempo real. Ele pode ser implementado em qualquer transporte duplex. A implementação atual é construído em cima de SockJS, que é um transporte de emulação WebSocket [2] - (https://meteorhacks.com/journey-into-meteors-reactivity/).
 
 h2. 4. Visão de Implementação
 
-h3. 4.1 Modelo de Banco de Dados
+A visão da implementação é uma das cinco visões de arquitetura de um sistema. As outras visões de arquitetura são a visão lógica, a visão de caso de uso, a visão de processos e a visão de implantação. A finalidade da visão de implementação é captar as decisões de arquitetura tomadas para a implementação.[3] - http://www.wthreex.com/rup/process/workflow/implemen/co_impvw.htm
 
+h3. 4.1 Modelo de Banco de Dados
 
 h3. 4.2 Diagrama de Classes
 
 h3. 4.3 Visão de Casos de Uso
+
+h2. 5. Visão de Implantação
+
+h2. 6. Visão Lógica
+
+h2. 7. Visão de Processos
+
