@@ -23,7 +23,7 @@ h2. 3. Descrição da Arquitetura
 
 A linguagem adotada pela equipe utiliza de uma arquitetura baseada em Cliente-Servidor cujo principal atrativo é a reatividade como pode ser visto na imagem abaixo.
 
-!https://www.gravitywell.co.uk/images/uploads/latest/article-images/meteorarchitecture.png(Meteor Architecture)!
+!http://imgur.com/2NkEF3F(Meteor Architecture)!
 
 h3. 3.1 Representação em pacotes e camadas
 
