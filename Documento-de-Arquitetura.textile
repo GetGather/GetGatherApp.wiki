@@ -43,6 +43,8 @@ h3. 4.2 Diagrama de Classes
 
 h3. 4.3 Visão de Casos de Uso
 
+!https://github.com/GetGather/GetGatherApp/blob/master/ImagesWiki/Diagrams/UseCase%20Diagram0.jpg(Diagrama de Classe)!
+
 h2. 5. Visão de Implantação
 
 h2. 6. Visão Lógica
