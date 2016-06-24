@@ -33,7 +33,8 @@ h2. 4. Visão de Implementação
 
 A visão da implementação é uma das cinco visões de arquitetura de um sistema. As outras visões de arquitetura são a visão lógica, a visão de caso de uso, a visão de processos e a visão de implantação. A finalidade da visão de implementação é captar as decisões de arquitetura tomadas para a implementação.[3] - http://www.wthreex.com/rup/process/workflow/implemen/co_impvw.htm
 
-
+h3. 4.1 Diagrama de Pacote 
+!https://github.com/GetGather/GetGatherApp/blob/29e45edaa96ac70e2111a37c14269d1008364964/ImagesWiki/Diagrams/Diagrama%20de%20Pacote.png!
 
 h2. 5. Visão de Casos de Uso
 
