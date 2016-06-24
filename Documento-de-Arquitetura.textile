@@ -43,7 +43,7 @@ h2. 5. Visão de Casos de Uso
 
 h2. 5. Visão de Implantação
 
-!https://github.com/GetGather/GetGatherApp/commit/a39a313fb93162917a647f24fafbd72e674c6630(Diagrama de Implantação)!
+!https://github.com/GetGather/GetGatherApp/blob/a39a313fb93162917a647f24fafbd72e674c6630/ImagesWiki/Diagrams/Diagrama%20Implantacao.png(Diagrama de Implantação)!
 
 h2. 6. Visão Lógica
 
