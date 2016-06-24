@@ -23,7 +23,7 @@ h2. 3. Descrição da Arquitetura
 
 A linguagem adotada pela equipe utiliza de uma arquitetura baseada em Cliente-Servidor cujo principal atrativo é a reatividade como pode ser visto na imagem abaixo.
 
-!http://imgur.com/2NkEF3F(Meteor Architecture)!
+!https://github.com/GetGather/GetGatherApp/blob/6bbbec44368d911532cf4badf4d6fccf4b9eb928/ImagesWiki/Diagrams/Meteor%20Architecture.png(Meteor Architecture)!
 
 h3. 3.1 Representação em pacotes e camadas
 
