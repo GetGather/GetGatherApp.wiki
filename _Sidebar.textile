@@ -18,6 +18,7 @@
 # "Contrato de Operação":https://github.com/GetGather/GetGatherApp/wiki/Contrato-de-Operação
 # "Documento de Arquitetura":https://github.com/GetGather/GetGatherApp/wiki/Documento-de-Arquitetura
 
-*Documento de Controle*
+*Documentos de Controle*
 # "Metricas":https://github.com/GetGather/GetGatherApp/wiki/Metricas-Extraidas
 # "Design Patterns":https://github.com/GetGather/GetGatherApp/wiki/Design-Patterns
+# "Conclusões":https://github.com/GetGather/GetGatherApp/wiki/Design-Patterns
