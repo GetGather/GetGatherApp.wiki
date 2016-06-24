@@ -39,13 +39,19 @@ A visão da implementação é uma das cinco visões de arquitetura de um sistem
 
 h2. 5. Visão de Casos de Uso
 
+A visão de caso de uso como o próprio nome explica esta ligado diretamente as funcionalidades do sistema por um lado mais voltado para requisitos funcionais.
+
 !https://github.com/GetGather/GetGatherApp/blob/master/ImagesWiki/Diagrams/UseCase%20Diagram0.jpg(Diagrama de Classe)!
 
 h2. 5. Visão de Implantação
 
+Na visão de implantação são descritos todos os ambientes em que será implementado o software, sejam servidores, devices, se é somente uma aplicação Client Side entre outros. No caso do GetGather por se tratar de uma aplicação móvel, existe um servidor para nossa aplicação onde ficam armazenados contextos de negócio do aplicativo, existe um servidor para a disponibilização do app seja ele Android (Play Store) ou iOS (App Store), e por ultimo é lado cliente da aplicação que está ligado ao device do usuário.
+
 !https://github.com/GetGather/GetGatherApp/blob/a39a313fb93162917a647f24fafbd72e674c6630/ImagesWiki/Diagrams/Diagrama%20Implantacao.png(Diagrama de Implantação)!
 
 h2. 6. Visão Lógica
+
+A visão lógica descreve requisitos comportamentais do sistema em um conjunto de abstrações. Os diagramas levantados pelo grupo se encontram abaixo. Não se viu a necessidade da elaboração de um diagrama de colaboração.
 
 h3. 6.1 Modelo de Banco de Dados
 
@@ -54,5 +60,3 @@ h3. 6.1 Modelo de Banco de Dados
 h3. 6.2 Diagrama de Classes
 
 !http://i.imgur.com/rWo8rak.png(Class Diagram)!
-
-h2. 7. Visão de Processos
