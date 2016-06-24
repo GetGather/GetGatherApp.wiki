@@ -25,8 +25,6 @@ A linguagem adotada pela equipe utiliza de uma arquitetura baseada em Cliente-Se
 
 !https://github.com/GetGather/GetGatherApp/blob/6bbbec44368d911532cf4badf4d6fccf4b9eb928/ImagesWiki/Diagrams/Meteor%20Architecture.png(Meteor Architecture)!
 
-h3. 3.1 Representação em pacotes e camadas
-
 h3. 3.2 Restrições e Tecnologias utilizadas
 
 Meteor é um framework JavaScript full-stack. Ele é executado no cliente eo servidor. O cliente se comunica com o servidor usando um protocolo chamado DDP.DDP é uma pequena protocolo, que é otimizada para comunicação em tempo real. Ele pode ser implementado em qualquer transporte duplex. A implementação atual é construído em cima de SockJS, que é um transporte de emulação WebSocket [2] - (https://meteorhacks.com/journey-into-meteors-reactivity/).
