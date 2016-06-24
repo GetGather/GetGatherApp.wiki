@@ -49,6 +49,8 @@ h2. 6. Visão Lógica
 
 h3. 6.1 Modelo de Banco de Dados
 
+!https://github.com/GetGather/GetGatherApp/blob/0ab87dd39fb045bc76add0464407e89ca4a6157d/ImagesWiki/Diagrams/MER.png(MER)!
+
 h3. 6.2 Diagrama de Classes
 
 !http://i.imgur.com/rWo8rak.png(Class Diagram)!
