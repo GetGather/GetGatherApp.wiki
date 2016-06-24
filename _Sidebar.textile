@@ -21,4 +21,4 @@
 *Documentos de Controle*
 # "Metricas":https://github.com/GetGather/GetGatherApp/wiki/Metricas-Extraidas
 # "Design Patterns":https://github.com/GetGather/GetGatherApp/wiki/Design-Patterns
-# "Conclusões":https://github.com/GetGather/GetGatherApp/wiki/Design-Patterns
+# "Conclusões":https://github.com/GetGather/GetGatherApp/wiki/Conclusões
