@@ -1,0 +1,14 @@
+# Caso de Uso 3
+
+|_.Caso de Uso|UC 3 - Excluir Participante|
+|_.Objetivo| O dono do club poder excluir participantes que se encontram inscritos no club. |
+|_.Atores|Gatherer|
+|_.Prioridade|Baixa|
+|_.Pré-Condições|Estar Logado no sistema e possuir um Club|
+|_.Pós-Condições|Usuario excluido com exito|
+|_.Fluxo Principal| 1. Clicar no campo de excluir participante
+2. Clicar no participante em questão.
+3. Confirmar a exclusão.
+4. Caso de uso se encerra|
+|_.Fluxo Alternativo|Não há |
+|_.Fluxo de Exceção| Se não confirmada a exclusão, volta para a página com a lista dos participantes|
