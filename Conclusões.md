@@ -11,4 +11,5 @@ Com o fim da disciplina ficam algumas lições dentre as quais algumas tem cará
 * Escolha da Linguagem
 * Gestão do Tempo
 * Outras Disciplinas
+* Motivação
  
